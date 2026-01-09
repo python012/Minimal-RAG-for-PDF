@@ -1,0 +1,34 @@
+# Core LangChain framework
+langchain==1.2.0
+langchain-core==1.2.4
+langchain-community==0.4.1
+langchain-text-splitters==1.1.0
+
+# Vector database
+chromadb==1.3.7
+langchain-chroma==1.1.0
+
+# Alibaba DashScope (Qwen models + embeddings)
+dashscope==1.25.5
+
+# PDF parsing
+unstructured==0.18.21
+unstructured-client==0.42.6
+unstructured-inference==1.1.2
+unstructured.pytesseract==0.3.15
+pi-heif
+
+# Web UI
+streamlit==1.52.2
+
+# Configuration management
+python-dotenv==1.2.1
+
+# Local Ollama support (for MODEL_PROVIDER=ollama)
+langchain-ollama
+
+# Optional: Azure/OpenAI provider support (for MODEL_PROVIDER=azure_openai or openai)
+# langchain-openai
+
+# Optional: for running aliyun-qwen-api-demo/
+# openai>=1.0.0  # DashScope compatible with OpenAI SDK
